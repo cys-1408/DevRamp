@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom properties for theming */
+:root {
+  --bg: #f8fafc;
+  --fg: #0f172a;
+  --muted: #64748b;
+  --accent: #1e40af;
+  --card: #ffffff;
+  --border: #e2e8f0;
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0s !important;
+  }
+}
+
+/* Card base styles */
+.card {
+  background-color: var(--card);
+  border-color: var(--border);
+}
+
+.border-border {
+  border-color: var(--border);
+}
+
+.border-border-hover:hover {
+  border-color: #cbd5e1;
+}
+
+/* Animation utilities */
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slide-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 200ms ease-out forwards;
+}
+
+.animate-fade-in.delay-150ms {
+  animation-delay: 150ms;
+}
+
+.animate-slide-in {
+  animation: slide-in 150ms ease-out forwards;
+}
+
+/* Focus states */
+.focus-visible:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Input styles */
+input[type="text"] {
+  appearance: none;
+}
+
+/* Button styles */
+button {
+  appearance: none;
+}

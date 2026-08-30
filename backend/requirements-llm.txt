@@ -1,0 +1,16 @@
+# Optional LLM provider dependencies.
+# Install what you need alongside the base requirements:
+#
+#   pip install -r backend/requirements.txt -r backend/requirements-llm.txt
+#
+# The base application runs fully without any of these packages.
+# Missing packages fall back to the deterministic static provider automatically.
+
+# IBM watsonx.ai (preferred provider)
+ibm-watsonx-ai>=1.0.0
+
+# OpenAI (alternative provider)
+# openai>=1.0.0
+
+# Anthropic (alternative provider)
+# anthropic>=0.20.0
